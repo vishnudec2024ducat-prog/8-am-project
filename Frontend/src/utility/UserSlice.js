@@ -8,7 +8,7 @@ const getAllUsers = createAsyncThunk("getAllUsers", async ()=>{
 export const isCurrentUser = createAsyncThunk("isCurrentUser", async ()=>{
   try {
     console.log("ahdufgyu");
-    let res = await axios.get("http://localhost:8000/api/user/current", {
+    let res = await axios.get(`${process.env.API_URL}user/current`, {
       withCredentials: true,
     });
   } catch (error) {
